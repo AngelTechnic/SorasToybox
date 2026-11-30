@@ -51,6 +51,8 @@ namespace SorasToybox.Items
                 Visuals = Visuals.Slap,
                 AnimationTarget = Targeting.Slot_Front,
                 Effects = [
+                    Effects.GenerateEffect(desyncGet, 1, Targeting.Slot_SelfSlot),
+                    Effects.GenerateEffect(desyncSet, 1, Targeting.Slot_SelfSlot, Effects.CheckPreviousEffectCondition(false, 1)),
                     Effects.GenerateEffect(wheresMyPigment, 1, Targeting.Slot_Front),
                     Effects.GenerateEffect(desyncGet, 1, Targeting.Slot_SelfSlot),
                     Effects.GenerateEffect(entropyByPrevious, 1, Targeting.Slot_Front),

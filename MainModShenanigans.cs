@@ -181,6 +181,7 @@ namespace SorasToybox //Mod namespace
                 BurningShame.Add();
                 Deathmatch.Add();
                 Sinful.Add();
+                Zizlet.Add();
                 Crashout.Add();
                 FakeFaceless.Add();
             }
@@ -218,6 +219,7 @@ namespace SorasToybox //Mod namespace
                 TestEncounter.Add();
                 LitanyEncounters.Add();
                 GearYinimroEncounters.Add();
+                ZizletEncounters.Add();
                 CrashoutEncounters.Add();
                 CompatAbyssEncounters.Add();
                 DeathmatchEncounter.Add();

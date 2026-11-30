@@ -87,8 +87,8 @@ namespace SorasToybox.Enemies
                 CombatSprite = ResourceLoader.LoadSprite("timelineHumorIridescent", new Vector2(0.5f, 0f), 32),
                 OverworldDeadSprite = ResourceLoader.LoadSprite("noCorpse", new Vector2(0.5f, 0f), 32),
                 OverworldAliveSprite = ResourceLoader.LoadSprite("timelineHumorIridescent", new Vector2(0.5f, 0f), 32),
-                DamageSound = LoadedAssetsHandler.GetEnemy("WRK_EN").damageSound,
-                DeathSound = LoadedAssetsHandler.GetEnemy("WRK_EN").deathSound,
+                DamageSound = "event:/CorruHurt",
+                DeathSound = "event:/CorruDie",
             };
             //the passives will need to be fuddled with
             iridHumor.AddPassives([Passives.Pure, CustomPassive.BloatGenerator(1), Passives.GetCustomPassive("Condense_PA"), LoadedAssetsHandler.GetEnemy("Sinker_EN").passiveAbilities[0]]);

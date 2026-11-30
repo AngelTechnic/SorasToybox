@@ -88,7 +88,7 @@ namespace SorasToybox.Encounters
 
                 gearYinimroAbyssHard.SimpleAddEncounter(3, "GearYinimro_EN");
                 gearYinimroAbyssHard.SimpleAddEncounter(1, "GearYinimro_EN", 2, "BurningShame_EN", 1, "Sycophant_EN");
-                gearYinimroAbyssHard.SimpleAddEncounter(2, "GearYinimro_EN", 2, "MachineGnomes_EN");
+                gearYinimroAbyssHard.SimpleAddEncounter(2, "GearYinimro_EN", 1, "MachineGnomes_EN", 1, "SynestheticJumbleGuts_EN");
                 gearYinimroAbyssHard.SimpleAddEncounter(2, "GearYinimro_EN", 1, "WRK_EN", 1, "Streetlight_EN");
                 gearYinimroAbyssHard.SimpleAddEncounter(1, "GearYinimro_EN", 1, "Wug_EN", 1, "WRK_EN");
 

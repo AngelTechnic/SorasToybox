@@ -133,6 +133,7 @@ namespace SorasToybox.Encounters
         public static string Grey => "RusticJumbleguts_EN";
         public static string Gray => Grey;
         public static string Unstable => "JumbleGuts_Digital_EN";
+        public static string Mythos => "FormlessSpawn_EN";
 
         public static string Green => "FuckYouGuy_EN";
 
@@ -188,6 +189,7 @@ namespace SorasToybox.Encounters
         public static string Grey => "MortalSpoggle_EN";
         public static string Gray => Grey;
         public static string Unstable => "Spoggle_Mechanical_EN";
+        public static string Mythos => "LiveliestAwfulness_EN";
         public static string Green => "MycotoxicSpoggle_EN";
         public static string Irid => "AkashicSpoggle_EN";
         public static string Entropic => "OccultatedSpoggle_EN";
@@ -304,6 +306,22 @@ namespace SorasToybox.Encounters
         public static string Yellow => "YellowSymbol_EN";
         public static string Purple => "PurpleSymbol_EN";
     }
+    public static class Sibling
+    {
+        public static string Yellow => "YellowSibling_EN";
+        public static string Purple => "PurpleSibling_EN";
+        public static string Red => "RedSibling_EN";
+        public static string Blue => "BlueSibling_EN";
+        public static string Green => "GreenSibling_EN";
+        public static string Grey => "GreySibling_EN";
+        public static string Entropic => "EntropicSibling_EN";
+        public static string Mythos => "MythosSibling_EN";
+        //public static string Grey => "GreySibling_EN";
+        public static string Gray => Grey;
+
+        //public static string Green => "GreenSibling_EN";
+    }
+
     public static class HiddenBloatfinger
     {
         public static string OrpheumFake => "SculptorBirdSculpture_EN";
@@ -413,6 +431,9 @@ namespace SorasToybox.Encounters
         public static string Puker => "PetrifiedPuker_EN";
         public static string Phalaris => "GreatPhalaris_EN";
         public static string Foundling => "ProdigalFoundling_EN";
+        public static string Help => "Help_Troller_EN";
+        public static string Reckoner => "Reckoner_Troller_EN";
+        public static string Troller => UnityEngine.Random.Range(0, 100) < 50 ? Help : Reckoner;
         public static string Synod => "CadaverSynod_EN";
         public static string Feaster => "FerrousFeaster_EN";
         public static string Alchemist => "AluminumAlchemist_EN";
@@ -470,6 +491,7 @@ namespace SorasToybox.Encounters
         }
 
         public static string Shame => "BurningShame_EN";
+        public static string Ziz => "ZizletEgg_EN";
 
 
     }

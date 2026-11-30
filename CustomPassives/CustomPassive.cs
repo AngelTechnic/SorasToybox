@@ -406,6 +406,26 @@ namespace SorasToybox.CustomPassives
                 Glossary.CreateAndAddCustom_PassiveToGlossary("Scourge", "While this unit lives, Whiplash will not be removed after it triggers.", ResourceLoader.LoadSprite("passive_scourge.png"));
             }
 
+            //speedrunner
+            if (!LoadedDBsHandler.PassiveDB._PassivesPool.Contains("Speedrunner_PA"))
+            {
+                StatusEffect_Apply_Effect gimmeVelocity = ScriptableObject.CreateInstance<StatusEffect_Apply_Effect>();
+                gimmeVelocity._Status = StatusField.GetCustomStatusEffect("Velocity_ID");
+                gimmeVelocity._MultPreviousExitValueForEntry = true;
+
+                PerformEffectAddingResultPassiveAbility speedrunner = ScriptableObject.CreateInstance<PerformEffectAddingResultPassiveAbility>();
+                speedrunner.m_PassiveID = "Speedrunner_PA";
+                speedrunner.passiveIcon = ResourceLoader.LoadSprite("passive_speedrunner.png");
+                speedrunner.doesPassiveTriggerInformationPanel = true;
+                speedrunner._triggerOn = [TriggerCalls.OnDamaged];
+                speedrunner.effects = [Effects.GenerateEffect(gimmeVelocity, 1, Targeting.Slot_SelfSlot)];
+                speedrunner._passiveName = "Speedrunner";
+                speedrunner._enemyDescription = "Gain Velocity equal to damage taken.";
+                speedrunner._characterDescription = "Gain Velocity equal to damage taken.";
+                Passives.AddCustomPassiveToPool("Speedrunner_PA", "Speedrunner", speedrunner);
+                Glossary.CreateAndAddCustom_PassiveToGlossary("Speedrunner", "Gain Velocity equal to damage taken.", ResourceLoader.LoadSprite("passive_speedrunner.png"));
+            }
+
 
 
             //Blooded Stuff

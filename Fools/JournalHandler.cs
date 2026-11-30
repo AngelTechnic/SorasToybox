@@ -7,6 +7,7 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Text;
+using SorasToybox.Encounters;
 
 
 namespace SorasToybox.Fools
@@ -151,6 +152,11 @@ namespace SorasToybox.Fools
             targetListKarma.Add("Chthonian_EN", "Chthonian");
             targetListKarma.Add("Pin_BOSS", "ReallyBigThumbtack");
             targetListKarma.Add("Erebus_BOSS", "Erebus");
+            targetListKarma.Add(Reminder.Deathmatch, "Sinful");
+            targetListKarma.Add("SullenPrioress_EN", "Prioress");
+            targetListKarma.Add("IndignantPrioress_EN", "Prioress");
+            targetListKarma.Add("ZizletEgg_EN", "ZizletEgg");
+            targetListKarma.Add("Zizlet_EN", "Zizlet");
 
             Dictionary<string, Dictionary<string, string>> targetAltListKarma = new Dictionary<string, Dictionary<string, string>>();
 

@@ -86,7 +86,7 @@ namespace SorasToybox.Enemies
             sinfulDeployment._passiveName = "Deployment (11)";
             sinfulDeployment.passiveIcon = ResourceLoader.LoadSprite("IconDeployment");
             sinfulDeployment._characterDescription = "HOW DID YOU GET THIS? THIS DOES NOT BELONG HERE. YOU DO NOT BELONG IN PURGATORY.";
-            sinfulDeployment._enemyDescription = "On receiving 8 or more damage, a Burning Shame will crawl from the inflicted wound.";
+            sinfulDeployment._enemyDescription = "On receiving 11 or more damage, a Burning Shame will crawl from the inflicted wound.";
             sinfulDeployment.doesPassiveTriggerInformationPanel = true;
             sinfulDeployment._triggerOn = [TriggerCalls.OnDirectDamaged];
             sinfulDeployment.conditions = [eightOrMore];

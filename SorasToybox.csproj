@@ -121,6 +121,7 @@
     <None Remove="Assets\Enemies\deadNowhere.png" />
     <None Remove="Assets\Enemies\DeadParadoxYinimro.png" />
     <None Remove="Assets\Enemies\DeadSinful.png" />
+    <None Remove="Assets\Enemies\DeadZizEgg.png" />
     <None Remove="Assets\Enemies\InfinityTasbehtDead.png" />
     <None Remove="Assets\Enemies\noCorpse.png" />
     <None Remove="Assets\Enemies\tango_dead.png" />
@@ -147,6 +148,8 @@
     <None Remove="Assets\Enemies\timelineSlatecarnate.png" />
     <None Remove="Assets\Enemies\timelineSusMung.png" />
     <None Remove="Assets\Enemies\TimelineTasbeht.png" />
+    <None Remove="Assets\Enemies\TimelineZizEgg.png" />
+    <None Remove="Assets\Enemies\TimelineZizlet.png" />
     <None Remove="Assets\Fools\Gazer\GazerTalk1.png" />
     <None Remove="Assets\Fools\Gazer\GazerTalk2.png" />
     <None Remove="Assets\Fools\Gazer\GazerTalk3.png" />
@@ -428,6 +431,7 @@
     <None Remove="Assets\Passives\passive_scourge.png" />
     <None Remove="Assets\Passives\passive_searchparty.png" />
     <None Remove="Assets\Passives\passive_shortwave.png" />
+    <None Remove="Assets\Passives\passive_speedrunner.png" />
     <None Remove="Assets\Passives\passive_suicidal.png" />
     <None Remove="Assets\Passives\ProductionPassive.png" />
     <None Remove="Assets\Pigments\Broken\BrokenMana.png" />
@@ -447,10 +451,13 @@
     <EmbeddedResource Include="Assets\Achievements\Deathmatch Unlocks\Ach_Deathmatch_Burnout.png" />
     <EmbeddedResource Include="Assets\Enemies\DeadCooler.png" />
     <EmbeddedResource Include="Assets\Enemies\DeadSinful.png" />
+    <EmbeddedResource Include="Assets\Enemies\DeadZizEgg.png" />
     <EmbeddedResource Include="Assets\Enemies\TimelineCooler.png" />
     <EmbeddedResource Include="Assets\Enemies\TimelineFreezerRed.png" />
     <EmbeddedResource Include="Assets\Enemies\TimelineSERVICE.png" />
     <EmbeddedResource Include="Assets\Enemies\TimelineSinful.png" />
+    <EmbeddedResource Include="Assets\Enemies\TimelineZizEgg.png" />
+    <EmbeddedResource Include="Assets\Enemies\TimelineZizlet.png" />
     <EmbeddedResource Include="Assets\Items\item_dickhead.png" />
     <EmbeddedResource Include="Assets\Items\item_dickhead_locked.png" />
     <EmbeddedResource Include="Assets\Items\item_monsterbirdhouse.png" />
@@ -884,6 +891,7 @@
     <EmbeddedResource Include="Assets\Passives\passive_riposte.png" />
     <EmbeddedResource Include="Assets\Passives\passive_searchparty.png" />
     <EmbeddedResource Include="Assets\Passives\passive_shortwave.png" />
+    <EmbeddedResource Include="Assets\Passives\passive_speedrunner.png" />
     <EmbeddedResource Include="Assets\Passives\passive_suicidal.png" />
     <EmbeddedResource Include="Assets\Passives\ProductionPassive.png" />
     <EmbeddedResource Include="Assets\Pigments\Broken\BrokenMana.png" />

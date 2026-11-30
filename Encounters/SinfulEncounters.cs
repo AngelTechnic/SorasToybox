@@ -36,11 +36,16 @@ namespace SorasToybox.Encounters
             sinfulHard.SimpleAddEncounter(1, Reminder.Deathmatch, 1, Enemies.Phobia);
             sinfulHard.SimpleAddEncounter(1, Reminder.Deathmatch, 1, "Idiotware_EN", 1, "SkeweringHomunculus_EN");
 
-            sinfulHard.SimpleAddEncounter(1, Reminder.Deathmatch, 2, "Eater_Invis_EN");
+
+            sinfulHard.SimpleAddEncounter(1, Reminder.Deathmatch, 3, "Eater_Invis_EN");
+            sinfulHard.SimpleAddEncounter(1, Reminder.Deathmatch, 2, "SullenPrioress_EN");
 
             //salt crossovers that i suggested
             sinfulHard.SimpleAddEncounter(1, Reminder.Deathmatch, 2, "Vivarium_EN");
             sinfulHard.SimpleAddEncounter(1, Reminder.Deathmatch, 3, "TortureMeNot_EN");
+            sinfulHard.SimpleAddEncounter(1, Reminder.Deathmatch, 2, Enemies.Troller);
+
+
 
             sinfulHard.SimpleAddEncounter(1, Reminder.Deathmatch, 1, "Marut_EN");
 
