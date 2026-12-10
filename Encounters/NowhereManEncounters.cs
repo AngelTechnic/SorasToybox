@@ -32,15 +32,16 @@ namespace SorasToybox.Encounters
                 nowhereManMedium.SimpleAddEncounter(1, "NowhereMan_EN", 1, "Sycophant_EN", 1, "Streetlight_EN");
                 nowhereManMedium.SimpleAddEncounter(1, "NowhereMan_EN", 1, "Wug_EN", 1, "Streetlight_EN");
                 nowhereManMedium.SimpleAddEncounter(1, "NowhereMan_EN", 1, "GearYinimro_EN");
-                nowhereManMedium.SimpleAddEncounter(1, "NowhereMan_EN", 1, "WRK_EN", 1, "Wug_EN");
+                nowhereManMedium.SimpleAddEncounter(1, "NowhereMan_EN", 1, "CriticalDarling_EN", 1, "Wug_EN");
                 nowhereManMedium.SimpleAddEncounter(1, "NowhereMan_EN", 1, "YesMan_EN");
-                nowhereManMedium.SimpleAddEncounter(1, "NowhereMan_EN", 1, "WRK_EN", 1, "Streetlight_EN");
+                nowhereManMedium.SimpleAddEncounter(1, "NowhereMan_EN", 1, "CriticalDarling_EN", 1, "Streetlight_EN");
                 nowhereManMedium.SimpleAddEncounter(1, "NowhereMan_EN", 1, "Sycophant_EN", 1, "BurningShame_EN");
                 nowhereManMedium.SimpleAddEncounter(1, "NowhereMan_EN", 1, "Wug_EN", 1, "BurningShame_EN");
                 nowhereManMedium.SimpleAddEncounter(1, "NowhereMan_EN", 1, "RedSibling_EN", 1, "Wug_EN");
                 nowhereManMedium.SimpleAddEncounter(1, "NowhereMan_EN", 1, "BlueSibling_EN", 1, "Wug_EN");
                 nowhereManMedium.SimpleAddEncounter(1, "NowhereMan_EN", 1, "YellowSibling_EN", 1, "Wug_EN");
                 nowhereManMedium.SimpleAddEncounter(1, "NowhereMan_EN", 1, "PurpleSibling_EN", 1, "Wug_EN");
+                nowhereManMedium.SimpleAddEncounter(1, "NowhereMan_EN", 3, Enemies.Plugin);
 
 
                 nowhereManMedium.AddEncounterToDataBases();
@@ -61,6 +62,7 @@ namespace SorasToybox.Encounters
                 nowhereManHard.SimpleAddEncounter(1, "NowhereMan_EN", 1, "YesMan_EN", 2, "BurningShame_EN");
                 nowhereManHard.SimpleAddEncounter(1, "NowhereMan_EN", 1, "Litany_EN", 1, "Parfait_EN");
                 nowhereManHard.SimpleAddEncounter(1, "NowhereMan_EN", 1, "ParadoxYinimro_EN");
+                nowhereManHard.SimpleAddEncounter(1, "NowhereMan_EN", 1, "FutureYinimroFast_EN", 1, "FutureYinimroSlow_EN");
                 nowhereManHard.SimpleAddEncounter(1, "NowhereMan_EN", 1, "Kcolclock_EN");
                 nowhereManHard.SimpleAddEncounter(1, "NowhereMan_EN", 1, "HandOfGod_EN");
                 nowhereManHard.SimpleAddEncounter(1, "NowhereMan_EN", 1, "Dozer_EN"); //This is the only fight where Dozer is not the main character.

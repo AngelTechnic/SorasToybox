@@ -27,7 +27,7 @@ namespace SorasToybox.Items
                 Flavour = "\"No such thing as a fair fight.\"",
                 Description = "Adds Hostile as a passive to everything on combat start.",
                 ShopPrice = 18,
-                IsShopItem = true,
+                IsShopItem = false,
                 StartsLocked = true,
                 EquippedModifiers = [hostileWearable],
                 TriggerOn = TriggerCalls.OnCombatStart,
@@ -44,7 +44,7 @@ namespace SorasToybox.Items
                 ItemType_GameIDs.Magic.ToString(),
             ];
 
-            ItemUtils.AddItemToShopStatsCategoryAndGamePool(urbanSurvival.item, new ItemModdedUnlockInfo("UrbanSurvivalGuide_SW", ResourceLoader.LoadSprite("item_urbansurvival_locked", null, 32, null), "DeathmatchBoss_ACH"));
+            ItemUtils.AddItemToTreasureStatsCategoryAndGamePool(urbanSurvival.item, new ItemModdedUnlockInfo("UrbanSurvivalGuide_SW", ResourceLoader.LoadSprite("item_urbansurvival_locked", null, 32, null), "DeathmatchBoss_ACH"));
             if (SorasToybox.extradebug.Value)
             {
                 Debug.Log("[ITEMS] Added the Urban Survival Guide.");

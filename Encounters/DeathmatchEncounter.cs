@@ -18,7 +18,7 @@ namespace SorasToybox.Encounters
             string deathmatchMusic = "";
             if (SorasToybox.altantagonistmusic.Value)
             {
-                deathmatchMusic = "event:/SorasMusic/Enemies/Bosses/DeathmatchMusic/In The Depths";
+                deathmatchMusic = "event:/SorasMusic/Enemies/Bosses/AltDeathmatchMusic/In The Depths";
             }
             else
             {

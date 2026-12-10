@@ -212,13 +212,13 @@ namespace SorasToybox.Fools
                 Effects =
                 [
                     Effects.GenerateEffect(getWhiplash, 9, Targeting.GenerateSlotTarget([1], false)),
-                    Effects.GenerateEffect(getHeal, 4, Targeting.Slot_AllyRight, Effects.CheckPreviousEffectCondition(true, 1)),
+                    Effects.GenerateEffect(getHeal, 4, Targeting.Slot_SelfAndRight, Effects.CheckPreviousEffectCondition(true, 1)),
                     Effects.GenerateEffect(getWhiplash, 9, Targeting.GenerateSlotTarget([2], false)),
-                    Effects.GenerateEffect(getHeal, 4, Targeting.Slot_AllyRight, Effects.CheckPreviousEffectCondition(true, 1)),
+                    Effects.GenerateEffect(getHeal, 4, Targeting.Slot_SelfAndRight, Effects.CheckPreviousEffectCondition(true, 1)),
                     Effects.GenerateEffect(getWhiplash, 9, Targeting.GenerateSlotTarget([3], false)),
-                    Effects.GenerateEffect(getHeal, 4, Targeting.Slot_AllyRight, Effects.CheckPreviousEffectCondition(true, 1)),
+                    Effects.GenerateEffect(getHeal, 4, Targeting.Slot_SelfAndRight, Effects.CheckPreviousEffectCondition(true, 1)),
                     Effects.GenerateEffect(getWhiplash, 9, Targeting.GenerateSlotTarget([4], false)),
-                    Effects.GenerateEffect(getHeal, 4, Targeting.Slot_AllyRight, Effects.CheckPreviousEffectCondition(true, 1)),
+                    Effects.GenerateEffect(getHeal, 4, Targeting.Slot_SelfAndRight, Effects.CheckPreviousEffectCondition(true, 1)),
                 ],
             };
             psi4.AddIntentsToTarget(Targeting.Slot_OpponentAllRights, ["Status_Whiplash"]);
@@ -313,7 +313,7 @@ namespace SorasToybox.Fools
                 Visuals = Visuals.HeartBreaker,
                 Effects =
                 [
-                    Effects.GenerateEffect(opinion3SubAct, 1, Targeting.Spec_Unit_AllOpponents_Strongest),
+                    Effects.GenerateEffect(opinion4SubAct, 1, Targeting.Spec_Unit_AllOpponents_Strongest),
                     Effects.GenerateEffect(getHeal, 11, Targeting.Spec_Unit_AllOpponents_Strongest),
                     Effects.GenerateEffect(whiplashByPrevious, 2, Targeting.Spec_Unit_AllOpponents_Strongest),
                 ],

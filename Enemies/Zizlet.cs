@@ -19,57 +19,11 @@ namespace SorasToybox.Enemies
             public override bool PerformEffect(CombatStats stats, IUnit caster, TargetSlotInfo[] targets, bool areTargetSlots, int entryVariable, out int exitAmount)
             {
                 exitAmount = 0;
-                bool GOING = Amount > 0;
-                if (Add) Amount++;
-                else Amount--;
-                if ((Amount > 0) == GOING) return Amount > 0;
-                if (Amount > 0)
+                if (CombatManager.Instance._stats.audioController.MusicCombatEvent.getParameterByName("ZizletHatched", out float num) == FMOD.RESULT.OK)
                 {
-                    if (changeMusic != null)
-                    {
-                        try { changeMusic.Abort(); } catch { UnityEngine.Debug.LogWarning("zizlet thread failed to shut down."); }
-                    }
-                    changeMusic = new System.Threading.Thread(GO);
-                    changeMusic.Start();
+                    CombatManager.Instance._stats.audioController.MusicCombatEvent.setParameterByName("ZizletHatched", Add ? num + entryVariable : (entryVariable > num ? 0 : num - entryVariable));
                 }
-                else
-                {
-                    if (changeMusic != null)
-                    {
-                        try { changeMusic.Abort(); } catch { UnityEngine.Debug.LogWarning("zizlet thread failed to shut down."); }
-                    }
-                    changeMusic = new System.Threading.Thread(STOP);
-                    changeMusic.Start();
-                }
-                return Amount > 0;
-            }
-
-            public static System.Threading.Thread changeMusic;
-            public static void GO()
-            {
-                int start = 0;
-                if (CombatManager.Instance._stats.audioController.MusicCombatEvent.getParameterByName("ZizletHatched", out float num) == RESULT.OK) start = (int)num;
-                //UnityEngine.Debug.Log("going: " + start);
-                for (int i = start; i <= 100 && Amount > 0; i++)
-                {
-                    CombatManager.Instance._stats.audioController.MusicCombatEvent.setParameterByName("ZizletHatched", i);
-                    System.Threading.Thread.Sleep(20);
-                    //if (i > 95) UnityEngine.Debug.Log("we;re getting there properly");
-                }
-                //UnityEngine.Debug.Log("done");
-            }
-            public static void STOP()
-            {
-                int start = 0;
-                if (CombatManager.Instance._stats.audioController.MusicCombatEvent.getParameterByName("ZizletHatched", out float num) == RESULT.OK) start = (int)num;
-                //UnityEngine.Debug.Log("going: " + start);
-                for (int i = start; i >= 0 && Amount <= 0; i--)
-                {
-                    CombatManager.Instance._stats.audioController.MusicCombatEvent.setParameterByName("ZizletHatched", i);
-                    System.Threading.Thread.Sleep(20);
-                    //if (i < 5) UnityEngine.Debug.Log("we;re getting there properly");
-                }
-                //UnityEngine.Debug.Log("done");
+                return true;
             }
         }
         public static void Add()
@@ -190,7 +144,7 @@ namespace SorasToybox.Enemies
 
             Ability wallbug = new("Wallbug", "ST_ZizWallbug_A")
             {
-                Description = "Moves the Rightmost enemy as far Left as possible.",
+                Description = "Moves the Rightmost enemy as far Left as possible.\nVelocity damage resolves once this move concludes.",
                 Visuals = Visuals.Bosch,
                 AnimationTarget = rightmostAlly,
                 Cost = [Pigments.Red, Pigments.Red],
@@ -206,7 +160,7 @@ namespace SorasToybox.Enemies
             wallbug.AddIntentsToTarget(Targeting.Slot_SelfAll, ["Misc_Hidden"]);
             Ability edgebug = new("Edgebug", "ST_ZizEdgebug_A")
             {
-                Description = "Moves the Leftmost enemy as far Right as possible.",
+                Description = "Moves the Leftmost enemy as far Right as possible.\nVelocity damage resolves once this move concludes.",
                 Visuals = Visuals.Bosch,
                 AnimationTarget = leftmostAlly,
                 Cost = [Pigments.Red, Pigments.Red],
@@ -224,12 +178,10 @@ namespace SorasToybox.Enemies
             zizlet.CombatEnterEffects = new EffectInfo[]
             {
                 Effects.GenerateEffect(add,1),
-                //Effects.GenerateEffect(ScriptableObject.CreateInstance<AmalgaDropFishEffect>(), 3)
             };
             zizlet.CombatExitEffects = new EffectInfo[]
             {
                 Effects.GenerateEffect(remove,1),
-                //Effects.GenerateEffect(ScriptableObject.CreateInstance<AmalgaDropFishEffect>(), 3)
             };
 
 
@@ -296,6 +248,7 @@ namespace SorasToybox.Enemies
             ];
             Passives.AddCustomPassiveToPool("ST_PatientZizEgg_PA", "Architect", patientPassive);
             zizletEgg.AddPassive(patientPassive);
+
 
             zizletEgg.AddEnemyAbilities([architect]);
             zizletEgg.AddEnemy(false, false, false);

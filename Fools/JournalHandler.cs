@@ -72,6 +72,9 @@ namespace SorasToybox.Fools
             targetListMercurie.Add("SenekTasbeht_EN", "SenekTasbeht");
             targetListMercurie.Add("InfinityTasbeht_EN", "InfinityTasbeht");
             targetListMercurie.Add("Gammamite_EN", "Gammamite");
+            targetListMercurie.Add("Plugin_EN", "Plugin");
+            targetListMercurie.Add("FutureYinimroFast_EN", "FutureYinimro");
+            targetListMercurie.Add("FutureYinimroSlow_EN", "FutureYinimro");
 
             Dictionary<string, Dictionary<string, string>> targetAltListMercurie = new Dictionary<string, Dictionary<string, string>>();
 

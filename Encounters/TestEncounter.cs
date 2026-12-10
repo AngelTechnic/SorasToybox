@@ -20,7 +20,7 @@ namespace SorasToybox.Encounters
             EnemyEncounter_API testMedium = new EnemyEncounter_API(0, "H_Zone01_SoraTest_Medium_EnemyBundle", soraTestSign)
             {
                 //Where would we be without good music?
-                MusicEvent = "event:/SorasMusic/Enemies/ZizletMusic/ZizletTheme",
+                MusicEvent = "event:/LexemMusic",
                 RoarEvent = "event:/SorasSFX/Enemies/Zizlet/ZizletRoar",
 
             };

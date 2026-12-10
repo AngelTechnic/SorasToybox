@@ -116,6 +116,7 @@
     <None Remove="Assets\Enemies\Bosses\TimelineDesibonRevengeBoss.png" />
     <None Remove="Assets\Enemies\DeadCooler.png" />
     <None Remove="Assets\Enemies\deadDozer.png" />
+    <None Remove="Assets\Enemies\DeadFutureYinimro.png" />
     <None Remove="Assets\Enemies\DeadGearYinimro.png" />
     <None Remove="Assets\Enemies\deadLitany.png" />
     <None Remove="Assets\Enemies\deadNowhere.png" />
@@ -134,6 +135,8 @@
     <None Remove="Assets\Enemies\timelineFourNowheres.png" />
     <None Remove="Assets\Enemies\TimelineFreezerRed.png" />
     <None Remove="Assets\Enemies\TimelineFriendlyGearYinimro.png" />
+    <None Remove="Assets\Enemies\TimelineFutureYinimroFast.png" />
+    <None Remove="Assets\Enemies\TimelineFutureYinimroSlow.png" />
     <None Remove="Assets\Enemies\TimelineGearYinimro.png" />
     <None Remove="Assets\Enemies\timelineHumorIridescent.png" />
     <None Remove="Assets\Enemies\TimelineInfinityTasbeht.png" />
@@ -427,6 +430,7 @@
     <None Remove="Assets\Passives\passive_lockstep.png" />
     <None Remove="Assets\Passives\passive_overtuned.png" />
     <None Remove="Assets\Passives\passive_quicktempered.png" />
+    <None Remove="Assets\Passives\passive_rebornFYinimro.png" />
     <None Remove="Assets\Passives\passive_riposte.png" />
     <None Remove="Assets\Passives\passive_scourge.png" />
     <None Remove="Assets\Passives\passive_searchparty.png" />
@@ -450,10 +454,13 @@
     <EmbeddedResource Include="Assets\Achievements\Ach_Tragedy_Paradox.png" />
     <EmbeddedResource Include="Assets\Achievements\Deathmatch Unlocks\Ach_Deathmatch_Burnout.png" />
     <EmbeddedResource Include="Assets\Enemies\DeadCooler.png" />
+    <EmbeddedResource Include="Assets\Enemies\DeadFutureYinimro.png" />
     <EmbeddedResource Include="Assets\Enemies\DeadSinful.png" />
     <EmbeddedResource Include="Assets\Enemies\DeadZizEgg.png" />
     <EmbeddedResource Include="Assets\Enemies\TimelineCooler.png" />
     <EmbeddedResource Include="Assets\Enemies\TimelineFreezerRed.png" />
+    <EmbeddedResource Include="Assets\Enemies\TimelineFutureYinimroFast.png" />
+    <EmbeddedResource Include="Assets\Enemies\TimelineFutureYinimroSlow.png" />
     <EmbeddedResource Include="Assets\Enemies\TimelineSERVICE.png" />
     <EmbeddedResource Include="Assets\Enemies\TimelineSinful.png" />
     <EmbeddedResource Include="Assets\Enemies\TimelineZizEgg.png" />
@@ -466,6 +473,7 @@
     <EmbeddedResource Include="Assets\Passives\DivinerPassive.png" />
     <EmbeddedResource Include="Assets\Passives\IconStonebloodBlue.png" />
     <EmbeddedResource Include="Assets\Passives\passive_chilly.png" />
+    <EmbeddedResource Include="Assets\Passives\passive_rebornFYinimro.png" />
     <EmbeddedResource Include="Assets\Passives\passive_scourge.png" />
   </ItemGroup>
 

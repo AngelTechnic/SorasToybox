@@ -477,6 +477,8 @@ namespace SorasToybox.Encounters
         public static string Wander => "WanderFellow_EN";
         public static string Streetlight => "Streetlight_EN";
         public static string Wug => "Wug_EN";
+        public static string Darling => "CriticalDarling_EN";
+        public static string Plugin => "Plugin_EN";
 
 
         //toybox gang
@@ -488,6 +490,9 @@ namespace SorasToybox.Encounters
         {
             public static string Gear => "GearYinimro_EN";
             public static string Paradox => "ParadoxYinimro_EN";
+            public static string FutureFast => "FutureYinimroFast_EN";
+            public static string FutureSlow => "FutureYinimroSlow_EN";
+
         }
 
         public static string Shame => "BurningShame_EN";

@@ -182,6 +182,7 @@ namespace SorasToybox //Mod namespace
                 Deathmatch.Add();
                 Sinful.Add();
                 Zizlet.Add();
+                FutureYinimro.Add();
                 Crashout.Add();
                 FakeFaceless.Add();
             }
@@ -220,6 +221,7 @@ namespace SorasToybox //Mod namespace
                 LitanyEncounters.Add();
                 GearYinimroEncounters.Add();
                 ZizletEncounters.Add();
+                FutureYinimroEncounters.Add();
                 CrashoutEncounters.Add();
                 CompatAbyssEncounters.Add();
                 DeathmatchEncounter.Add();
@@ -397,8 +399,9 @@ namespace SorasToybox //Mod namespace
                 TagEnemyIfExists("Mistake_EN", "Bug");
                 TagEnemyIfExists("Omission_EN", "Bug");
                 TagEnemyIfExists("Oversight_EN", "Bug");
-                TagEnemyIfExists("Lexem_EN", "Robot");
-                TagEnemyIfExists("Lexem_EN", "Zoincaillan");
+                //TagEnemyIfExists("Lexem_EN", "Robot");
+                //TagEnemyIfExists("Lexem_EN", "Zoincaillan");
+                TagEnemyIfExists("FriendEstelle_EN", "Friendly");
                 TagEnemyIfExists("ContainmentBlock_EN", "Friendly");
                 TagEnemyIfExists("HumourCholeric_EN", "FemaleID");
                 TagEnemyIfExists("HumourPhlegmatic_EN", "FemaleID");

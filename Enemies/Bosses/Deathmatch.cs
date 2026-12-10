@@ -366,11 +366,11 @@ namespace SorasToybox.Enemies
 
             if (LoadedAssetsHandler.GetCharacterAbility("ValerieThe1_A") != null)
             {
-                hangingVisuals = LoadedAssetsHandler.GetCharacterAbility("ValerieThe1_A").visuals;
+                hangingVisuals = Visuals.EndIt;
             }
             else
             {
-                hangingVisuals = Visuals.Headshot;
+                hangingVisuals = Visuals.EndIt;
             }
             
 

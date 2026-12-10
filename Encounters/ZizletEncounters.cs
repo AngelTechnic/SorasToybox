@@ -32,15 +32,19 @@ namespace SorasToybox.Encounters
                 RoarEvent = "event:/SorasSFX/Enemies/Zizlet/ZizletRoar",
             };
 
-            zizHard.SimpleAddEncounter(1, "ZizletEgg_EN", 2, "CriticalDarling_EN");
+            zizHard.SimpleAddEncounter(1, "ZizletEgg_EN", 2, Enemies.Darling);
             zizHard.SimpleAddEncounter(1, "ZizletEgg_EN", 2, Enemies.Yinimro.Gear);
             zizHard.SimpleAddEncounter(1, "ZizletEgg_EN", 1, "TheHandOfGod_EN");
-            zizHard.SimpleAddEncounter(1, Enemies.Ziz, 1, Enemies.Shambler, 1, Spoggle.Mythos);
             zizHard.SimpleAddEncounter(1, Enemies.Ziz, 1, Enemies.Shambler, 1, Jumble.Mythos);
-            zizHard.SimpleAddEncounter(1, Enemies.Ziz, 2, "Plugin_EN");
+            zizHard.SimpleAddEncounter(1, Enemies.Ziz, 3, "Plugin_EN");
             zizHard.SimpleAddEncounter(1, Enemies.Ziz, 2, Enemies.Wander);
             zizHard.SimpleAddEncounter(1, Enemies.Ziz, 1, Enemies.Polyp, 1, Spoggle.Mythos);
-            zizHard.SimpleAddEncounter(1, Enemies.Ziz, 1, Enemies.Polyp, 1, Jumble.Mythos);
+            zizHard.SimpleAddEncounter(1, Enemies.Ziz, 1, Enemies.Darling, 2, "Plugin_EN");
+            zizHard.SimpleAddEncounter(1, Enemies.Ziz, 1, Enemies.Darling, 2, "Streetlight_EN");
+            zizHard.SimpleAddEncounter(1, Enemies.Ziz, 4, "Wug_EN");
+            zizHard.SimpleAddEncounter(1, Enemies.Ziz, 2, "YesMan_EN");
+            zizHard.SimpleAddEncounter(1, Enemies.Ziz, 1, Enemies.Darling, 1, "YesMan_EN", 1, "Sycophant_EN");
+            zizHard.SimpleAddEncounter(1, Enemies.Ziz, 2, "Parfait_EN");
 
 
             zizHard.AddEncounterToDataBases();

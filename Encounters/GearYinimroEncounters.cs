@@ -86,11 +86,12 @@ namespace SorasToybox.Encounters
                     RoarEvent = "event:/IntrusiveRoar",
                 };
 
-                gearYinimroAbyssHard.SimpleAddEncounter(3, "GearYinimro_EN");
-                gearYinimroAbyssHard.SimpleAddEncounter(1, "GearYinimro_EN", 2, "BurningShame_EN", 1, "Sycophant_EN");
-                gearYinimroAbyssHard.SimpleAddEncounter(2, "GearYinimro_EN", 1, "MachineGnomes_EN", 1, "SynestheticJumbleGuts_EN");
-                gearYinimroAbyssHard.SimpleAddEncounter(2, "GearYinimro_EN", 1, "WRK_EN", 1, "Streetlight_EN");
-                gearYinimroAbyssHard.SimpleAddEncounter(1, "GearYinimro_EN", 1, "Wug_EN", 1, "WRK_EN");
+                gearYinimroAbyssHard.SimpleAddEncounter(3, Enemies.Yinimro.Gear);
+                gearYinimroAbyssHard.SimpleAddEncounter(1, Enemies.Yinimro.Gear, 2, Enemies.Shame, 1, "Sycophant_EN");
+                gearYinimroAbyssHard.SimpleAddEncounter(2, Enemies.Yinimro.Gear, 1, "MachineGnomes_EN", 1, "SynestheticJumbleGuts_EN");
+                gearYinimroAbyssHard.SimpleAddEncounter(2, Enemies.Yinimro.Gear, 1, Enemies.Darling, 1, "Streetlight_EN");
+                gearYinimroAbyssHard.SimpleAddEncounter(2, Enemies.Yinimro.Gear, 2, Enemies.Darling);
+                gearYinimroAbyssHard.SimpleAddEncounter(2, Enemies.Yinimro.Gear, 3, Enemies.Plugin);
 
                 gearYinimroAbyssHard.AddEncounterToDataBases();
                 EnemyEncounterUtils.AddEncounterToCustomZoneSelector(Abyss.H.YinimroG.Hard, 7, "TheAbyss_Zone3", BundleDifficulty.Hard);

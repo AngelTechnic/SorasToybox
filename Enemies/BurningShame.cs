@@ -14,7 +14,6 @@ namespace SorasToybox.Enemies
 {
     public class BurningShame
     {
-
         public class ShameDynamicMusicEffect : EffectSO
         {
             public static int Amount = 0;
