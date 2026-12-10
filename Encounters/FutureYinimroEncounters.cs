@@ -48,7 +48,6 @@ namespace SorasToybox.Encounters
             futureYinimroHard.SimpleAddEncounter(2, "FutureYinimroFast_EN", 1, "GearYinimro_EN");
             futureYinimroHard.SimpleAddEncounter(2, "FutureYinimroSlow_EN", 1, "Faceless_EN", 1, "YesMan_EN");
             futureYinimroHard.SimpleAddEncounter(1, "FutureYinimroSlow_EN", 1, "Faceless_EN", 2, "Streetlight_EN");
-            futureYinimroHard.SimpleAddEncounter(2, "FutureYinimroSlow_EN", 1, "CriticalDarling_EN");
             futureYinimroHard.SimpleAddEncounter(1, "FutureYinimroFast_EN", 1, "FutureYinimroSlow_EN", 2, "YesMan_EN");
             futureYinimroHard.SimpleAddEncounter(1, "FutureYinimroFast_EN", 1, "FutureYinimroSlow_EN", 1, "Parfait_EN");
             futureYinimroHard.SimpleAddEncounter(1, "FutureYinimroFast_EN", 1, "FutureYinimroSlow_EN", 1, "WanderFellow_EN");

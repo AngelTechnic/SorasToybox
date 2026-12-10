@@ -46,9 +46,6 @@ namespace SorasToybox.Encounters
             sinfulHard.SimpleAddEncounter(1, Reminder.Deathmatch, 2, Enemies.Troller);
 
 
-
-            sinfulHard.SimpleAddEncounter(1, Reminder.Deathmatch, 1, "Marut_EN");
-
             sinfulHard.AddEncounterToDataBases();
             EnemyEncounterUtils.AddEncounterToZoneSelector(Garden.H.Reminder.Deathmatch.Hard, 10, ZoneType_GameIDs.Garden_Hard, BundleDifficulty.Hard);
         }

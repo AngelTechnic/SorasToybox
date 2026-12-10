@@ -126,7 +126,7 @@ namespace SorasToybox.Enemies
 
             Ability fastTimeshift = new("Timeshift", "ST_FastTimeshift_A")
             {
-                Description = "Deals a very Agonizing amount of damage to the Opposing party member and Wards them.\nRelocate to a new position.",
+                Description = "Deals a very Agonizing amount of damage to the Opposing party member and Wards them.\nRelocate to an unoccupied position.",
                 Rarity = Rarity.Common,
                 AnimationTarget = Targeting.Slot_Front,
                 Visuals = LoadedAssetsHandler.GetEnemyAbility("KatDefrag_A").visuals,

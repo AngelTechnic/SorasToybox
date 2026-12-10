@@ -12,8 +12,8 @@ namespace SorasToybox.Fools
         public static void Add()
         {
             //setting up effects and whatnot
-            DirectDeathEffect stfuNoOneLikesYou = ScriptableObject.CreateInstance<DirectDeathEffect>();
-            stfuNoOneLikesYou._obliterationDeath = true;
+            DamageEffect stfuNoOneLikesYou = ScriptableObject.CreateInstance<DamageEffect>();
+            
 
             UnboundedHealEffect unboundHeal = ScriptableObject.CreateInstance<UnboundedHealEffect>();
             unboundHeal._repeatChance = 75;
@@ -100,7 +100,7 @@ namespace SorasToybox.Fools
             Ability mantle = new Ability("ST_VenzaMantle_A")
             {
                 Name = "Mantle",
-                Description = "Attempt to resurrect a party member in the left slot, if it is empty. If successful, kill Venza.",
+                Description = "Attempt to resurrect a party member in the left slot, if it is empty. If successful, take 1 damage.",
                 AbilitySprite = ResourceLoader.LoadSprite("venza_presence.png"),
                 Cost = [Pigments.Purple, Pigments.Purple, Pigments.Grey, Pigments.Grey, Pigments.Grey],
                 Effects =
