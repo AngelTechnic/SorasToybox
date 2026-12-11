@@ -200,16 +200,19 @@ namespace SorasToybox.Enemies
             slowAeon.AddIntentsToTarget(Targeting.Slot_Front, [nameof(IntentType_GameIDs.Heal_11_20)]);
 
 
+            AnimationVisualsEffect slowTimeshiftVisuals = ScriptableObject.CreateInstance<AnimationVisualsEffect>();
+            slowTimeshiftVisuals._visuals = LoadedAssetsHandler.GetEnemyAbility("KatDefrag_A").visuals;
+            slowTimeshiftVisuals._animationTarget = Targeting.Slot_Front;
+
             Ability slowTimeshift = new(fastTimeshift.ability._abilityName, "ST_SlowTimeshift_A")
             {
                 Description = "Might move to a random unoccupied position. If not, Seal the Opposing party member.\nInflicts a very Agonizing amount of Atrophy to the Opposing party member.",
                 Rarity = Rarity.Common,
-                AnimationTarget = Targeting.Slot_Front,
-                Visuals = LoadedAssetsHandler.GetEnemyAbility("KatDefrag_A").visuals,
                 Effects =
                 [
                     Effects.GenerateEffect(ScriptableObject.CreateInstance<MoveToRandomEmptyTileEffect>(), 1, Targeting.Slot_SelfSlot, Effects.ChanceCondition(50)),
-                    Effects.GenerateEffect(getSealed, 2, Targeting.Slot_Front, Effects.CheckPreviousEffectCondition(false, 1)),
+                    Effects.GenerateEffect(slowTimeshiftVisuals, 1, Targeting.Slot_SelfSlot),
+                    Effects.GenerateEffect(getSealed, 2, Targeting.Slot_Front, Effects.CheckPreviousEffectCondition(false, 2)),
                     Effects.GenerateEffect(getAtrophy, 10, Targeting.Slot_Front),
 
                 ],
