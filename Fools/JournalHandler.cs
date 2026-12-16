@@ -61,6 +61,7 @@ namespace SorasToybox.Fools
             targetListMercurie.Add("PrizedCatch_EN", "PrizedCatch");
             targetListMercurie.Add("RealisticTank_EN", "RealisticTank");
             targetListMercurie.Add("Katalixi_BOSS", "Katalixi");
+            targetListMercurie.Add("Continuum_BOSS", "Continuum");
             targetListMercurie.Add("YNL_EN", "YourNewLife");
             targetListMercurie.Add("NowhereMan_EN", "NowhereMan");
             targetListMercurie.Add("BFElemental_EN", "Brainfuck");
@@ -123,6 +124,7 @@ namespace SorasToybox.Fools
             targetListKarma.Add("Home_EN", "Home");
             targetListKarma.Add("Primus_EN", "Primus");
             targetListKarma.Add("Katalixi_BOSS", "Katalixi");
+            targetListKarma.Add("Continuum_BOSS", "Continuum");
             targetListKarma.Add("SkullHermit_Hidden_EN", "Hermit1");
             targetListKarma.Add("RiftMiniboss_EN", "RiftMiniboss");
             targetListKarma.Add("ArtilleryWitch_EN", "ArtilleryWitch");
