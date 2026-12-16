@@ -206,13 +206,13 @@ namespace SorasToybox.Enemies
 
             Ability slowTimeshift = new(fastTimeshift.ability._abilityName, "ST_SlowTimeshift_A")
             {
-                Description = "Might move to a random unoccupied position. If not, Seal the Opposing party member.\nInflicts a very Agonizing amount of Atrophy to the Opposing party member.",
+                Description = "Attempts to Seal the Opposing party member. If that fails, relocate to an unoccupied position.\nInflicts a very Agonizing amount of Atrophy to the Opposing party member.",
                 Rarity = Rarity.Common,
                 Effects =
                 [
-                    Effects.GenerateEffect(ScriptableObject.CreateInstance<MoveToRandomEmptyTileEffect>(), 1, Targeting.Slot_SelfSlot, Effects.ChanceCondition(50)),
+                    Effects.GenerateEffect(getSealed, 2, Targeting.Slot_Front),
+                    Effects.GenerateEffect(ScriptableObject.CreateInstance<MoveToRandomEmptyTileEffect>(), 1, Targeting.Slot_SelfSlot,  Effects.CheckPreviousEffectCondition(false, 1)),
                     Effects.GenerateEffect(slowTimeshiftVisuals, 1, Targeting.Slot_SelfSlot),
-                    Effects.GenerateEffect(getSealed, 2, Targeting.Slot_Front, Effects.CheckPreviousEffectCondition(false, 2)),
                     Effects.GenerateEffect(getAtrophy, 10, Targeting.Slot_Front),
 
                 ],

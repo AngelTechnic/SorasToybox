@@ -31,7 +31,7 @@ namespace SorasToybox.Encounters
             futureYinimroMedium.SimpleAddEncounter(1, "FutureYinimroSlow_EN", 1, "CriticalDarling_EN");
 
             futureYinimroMedium.AddEncounterToDataBases();
-            EnemyEncounterUtils.AddEncounterToCustomZoneSelector(Abyss.H.YinimroF.Med, 10, "TheAbyss_Zone3", BundleDifficulty.Medium);
+            EnemyEncounterUtils.AddEncounterToCustomZoneSelector(Abyss.H.YinimroF.Med, 12, "TheAbyss_Zone3", BundleDifficulty.Medium);
 
             EnemyEncounter_API futureYinimroHard = new EnemyEncounter_API(0, Abyss.H.YinimroF.Hard, futureYinimroSign)
             {
@@ -55,7 +55,7 @@ namespace SorasToybox.Encounters
 
 
             futureYinimroHard.AddEncounterToDataBases();
-            EnemyEncounterUtils.AddEncounterToCustomZoneSelector(Abyss.H.YinimroF.Hard, 10, "TheAbyss_Zone3", BundleDifficulty.Hard);
+            EnemyEncounterUtils.AddEncounterToCustomZoneSelector(Abyss.H.YinimroF.Hard, 11, "TheAbyss_Zone3", BundleDifficulty.Hard);
             if (SorasToybox.extradebug.Value)
             {
                 UnityEngine.Debug.Log("[ENCOUNTERS] Future Yinimro Encounter loaded.");
