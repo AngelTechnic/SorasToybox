@@ -112,7 +112,7 @@ namespace SorasToybox.Enemies
             Ability chargeHeadOn = new("ST_ErebusCharge_A")
             {
                 Name = "Charge Head On",
-                Description = "Moves Left Twice, then deals damage to the Opposing party member equal to their amount of Strength.\nSiphon all Strength from the target.",
+                Description = "Moves Left Twice, then deals Painful damage to the Opposing party member boosted by their Strength.\nSiphon all Strength from the target.",
                 Visuals = Visuals.StompLeft,
                 AnimationTarget = Targeting.Slot_SelfAll,
                 Priority = Priority.Slow,
@@ -133,7 +133,7 @@ namespace SorasToybox.Enemies
             Ability rushStraightForward = new("ST_ErebusRush_A")
             {
                 Name = "Rush Straight Forward",
-                Description = "Moves Right Twice, then deals damage to the Opposing party member equal to their amount of Strength.\nSiphon all Strength from the target.",
+                Description = "Moves Right Twice, then deals Painful damage to the Opposing party member boosted by their Strength.\nSiphon all Strength from the target.",
                 Visuals = Visuals.StompRight,
                 AnimationTarget = Targeting.Slot_SelfAll,
                 Priority = Priority.Slow,

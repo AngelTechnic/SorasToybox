@@ -167,6 +167,7 @@ namespace SorasToybox //Mod namespace
                 Slatecarnate.Add();
             }
             Erebus.Add();
+            Camazotz.Add();
             //Siren Crossmod
             /*if (CrossMod.Siren)
             {
@@ -217,6 +218,7 @@ namespace SorasToybox //Mod namespace
             if (CrossMod.IntoTheAbyss)
             {
                 ErebusEncounter.Add();
+                CamazotzEncounter.Add();
                 TestEncounter.Add();
                 LitanyEncounters.Add();
                 GearYinimroEncounters.Add();
@@ -427,6 +429,7 @@ namespace SorasToybox //Mod namespace
 
             //Add items
             NarakaEmblem.Add();
+            WhiteCollar.Add();
             //sirencrossmod check
             if (CrossMod.Siren)
             {

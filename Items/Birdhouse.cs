@@ -109,7 +109,7 @@ namespace SorasToybox.Items
                 items = [monsterBirdhouse.Item_ID],
             };
 
-            ModdedAchievements unlockAchievement = new ModdedAchievements("Any Second Now", "Force a Paradox Yinimro to attack ten times in one round.", ResourceLoader.LoadSprite("Ach_Tragedy_Paradox", null, 32, null), achievementID);
+            ModdedAchievements unlockAchievement = new ModdedAchievements("Any Second Now", "Force a Paradox Yinimro to attack six times in one round.", ResourceLoader.LoadSprite("Ach_Tragedy_Paradox", null, 32, null), achievementID);
             unlockAchievement.AddNewAchievementToInGameCategory(AchievementCategoryIDs.TragediesTitleLabel);
 
             Unlocks.AddUnlock_ByID(unlockData);

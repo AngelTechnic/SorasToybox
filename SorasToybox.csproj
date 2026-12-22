@@ -9,6 +9,7 @@
   <ItemGroup>
     <None Remove="AssetBundles\sorastoybox" />
     <None Remove="AssetBundles\sorastoybox.meta" />
+    <None Remove="Assets\Achievements\Ach_Boss_Camazotz.png" />
     <None Remove="Assets\Achievements\Ach_Boss_Deathmatch.png" />
     <None Remove="Assets\Achievements\Ach_Boss_Desibon.png" />
     <None Remove="Assets\Achievements\Ach_Boss_Erebus.png" />
@@ -95,6 +96,11 @@
     <None Remove="Assets\Enemies\Bosses\Angel\TimelineAmorphousAngel.png" />
     <None Remove="Assets\Enemies\Bosses\Angel\TimelineAntipathAmalgam.png" />
     <None Remove="Assets\Enemies\Bosses\Angel\TimelineWarpedWings.png" />
+    <None Remove="Assets\Enemies\Bosses\Camazotz\CamazotzEnv.png" />
+    <None Remove="Assets\Enemies\Bosses\Camazotz\CamazotzNameplate.png" />
+    <None Remove="Assets\Enemies\Bosses\Camazotz\CamazotzPortal.png" />
+    <None Remove="Assets\Enemies\Bosses\Camazotz\CamazotzSplash.png" />
+    <None Remove="Assets\Enemies\Bosses\Camazotz\TimelineCamazotzBoss.png" />
     <None Remove="Assets\Enemies\Bosses\DeathmatchArenaIntroThingy.png" />
     <None Remove="Assets\Enemies\Bosses\DeathmatchPearl.png" />
     <None Remove="Assets\Enemies\Bosses\DeathmatchPortal.png" />
@@ -312,6 +318,8 @@
     <None Remove="Assets\Items\item_tonic_locked.png" />
     <None Remove="Assets\Items\item_trickbible.png" />
     <None Remove="Assets\Items\item_trickbible_locked.png" />
+    <None Remove="Assets\Items\item_whitecollar.png" />
+    <None Remove="Assets\Items\item_whitecollar_locked.png" />
     <None Remove="Assets\Items\item_worldofhassle.png" />
     <None Remove="Assets\Items\item_worldofhassle_locked.png" />
     <None Remove="Assets\Items\monsterbirdhouse_reallyslowslap.png" />
@@ -450,9 +458,15 @@
   </ItemGroup>
 
   <ItemGroup>
+    <EmbeddedResource Include="Assets\Achievements\Ach_Boss_Camazotz.png" />
     <EmbeddedResource Include="Assets\Achievements\Ach_Comedy_Crashout.png" />
     <EmbeddedResource Include="Assets\Achievements\Ach_Tragedy_Paradox.png" />
     <EmbeddedResource Include="Assets\Achievements\Deathmatch Unlocks\Ach_Deathmatch_Burnout.png" />
+    <EmbeddedResource Include="Assets\Enemies\Bosses\Camazotz\CamazotzEnv.png" />
+    <EmbeddedResource Include="Assets\Enemies\Bosses\Camazotz\CamazotzNameplate.png" />
+    <EmbeddedResource Include="Assets\Enemies\Bosses\Camazotz\CamazotzPortal.png" />
+    <EmbeddedResource Include="Assets\Enemies\Bosses\Camazotz\CamazotzSplash.png" />
+    <EmbeddedResource Include="Assets\Enemies\Bosses\Camazotz\TimelineCamazotzBoss.png" />
     <EmbeddedResource Include="Assets\Enemies\DeadCooler.png" />
     <EmbeddedResource Include="Assets\Enemies\DeadFutureYinimro.png" />
     <EmbeddedResource Include="Assets\Enemies\DeadSinful.png" />
@@ -469,6 +483,8 @@
     <EmbeddedResource Include="Assets\Items\item_dickhead_locked.png" />
     <EmbeddedResource Include="Assets\Items\item_monsterbirdhouse.png" />
     <EmbeddedResource Include="Assets\Items\item_monsterbirdhouse_locked.png" />
+    <EmbeddedResource Include="Assets\Items\item_whitecollar.png" />
+    <EmbeddedResource Include="Assets\Items\item_whitecollar_locked.png" />
     <EmbeddedResource Include="Assets\Items\monsterbirdhouse_reallyslowslap.png" />
     <EmbeddedResource Include="Assets\Passives\DivinerPassive.png" />
     <EmbeddedResource Include="Assets\Passives\IconStonebloodBlue.png" />

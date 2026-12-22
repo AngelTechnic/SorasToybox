@@ -138,7 +138,7 @@ namespace SorasToybox.Enemies
             PreviousComparatorCheckEffect TenPlus = ScriptableObject.CreateInstance<PreviousComparatorCheckEffect>();
             TenPlus._atOrAbove = true;
             TenPlus._entryIsComparator = false;
-            TenPlus._fixedComparator = 3;
+            TenPlus._fixedComparator = 6;
 
             ExtraVariableForNext_SVEffect paradoxGet = ScriptableObject.CreateInstance<ExtraVariableForNext_SVEffect>();
             paradoxGet.m_unitStoredDataID = "ParadoxTragedy_SV";

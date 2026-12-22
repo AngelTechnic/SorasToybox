@@ -6,6 +6,10 @@ namespace SorasToybox.Encounters
 {
     public class FutureYinimroEncounters
     {
+        public static string RandomFuture()
+        {
+            return UnityEngine.Random.Range(0, 2) == 1 ? Enemies.Yinimro.FutureFast : Enemies.Yinimro.FutureSlow;
+        }
         public static void Add()
         {
             //Future Yinimro encounter rules:
@@ -22,35 +26,30 @@ namespace SorasToybox.Encounters
 
             };
 
-            futureYinimroMedium.SimpleAddEncounter(1, "FutureYinimroFast_EN", 1, "FutureYinimroSlow_EN");
-            futureYinimroMedium.SimpleAddEncounter(1, "FutureYinimroFast_EN", 1, "YesMan_EN", 1, "Sycophant_EN");
-            futureYinimroMedium.SimpleAddEncounter(1, "FutureYinimroFast_EN", 1, "YesMan_EN", 1, "Sycophant_EN");
-            futureYinimroMedium.SimpleAddEncounter(2, "FutureYinimroFast_EN");
-            futureYinimroMedium.SimpleAddEncounter(1, "FutureYinimroSlow_EN", 1, "TortureMeNot_EN", 1, "Sycophant_EN");
-            futureYinimroMedium.SimpleAddEncounter(1, "FutureYinimroSlow_EN", 1, "WanderFellow_EN");
-            futureYinimroMedium.SimpleAddEncounter(1, "FutureYinimroSlow_EN", 1, "CriticalDarling_EN");
+            futureYinimroMedium.SimpleAddEncounter(1, RandomFuture(), 1, "YesMan_EN", 1, "Sycophant_EN");
+            futureYinimroMedium.SimpleAddEncounter(2, RandomFuture());
+            futureYinimroMedium.SimpleAddEncounter(1, RandomFuture(), 1, "TortureMeNot_EN", 1, "Sycophant_EN");
+            futureYinimroMedium.SimpleAddEncounter(1, RandomFuture(), 1, "WanderFellow_EN");
+            futureYinimroMedium.SimpleAddEncounter(1, RandomFuture(), 1, "CriticalDarling_EN");
 
             futureYinimroMedium.AddEncounterToDataBases();
             EnemyEncounterUtils.AddEncounterToCustomZoneSelector(Abyss.H.YinimroF.Med, 12, "TheAbyss_Zone3", BundleDifficulty.Medium);
 
             EnemyEncounter_API futureYinimroHard = new EnemyEncounter_API(0, Abyss.H.YinimroF.Hard, futureYinimroSign)
             {
-                MusicEvent = "event:/SorasMusic/Enemies/YinimroMusic/SiriusopolisUptown",
+                MusicEvent = "event:/SorasMusic/Enemies/YinimroMusic/Si riusopolisUptown",
                 RoarEvent = "event:/SorasSFX/Enemies/FutureYinimro/FutureYRoar",
             };
 
-            futureYinimroHard.SimpleAddEncounter(2, "FutureYinimroFast_EN", 1, "WanderFellow_EN");
-            futureYinimroHard.SimpleAddEncounter(2, "FutureYinimroFast_EN", 1, "FutureYinimroSlow_EN");
-            futureYinimroHard.SimpleAddEncounter(2, "FutureYinimroSlow_EN", 2, "CriticalDarling_EN");
-            futureYinimroHard.SimpleAddEncounter(2, "FutureYinimroSlow_EN", 1, "WanderFellow_EN");
-            futureYinimroHard.SimpleAddEncounter(2, "FutureYinimroSlow_EN", 1, "MechanicalAngel_EN");
-            futureYinimroHard.SimpleAddEncounter(2, "FutureYinimroFast_EN", 1, "Parfait_EN");
-            futureYinimroHard.SimpleAddEncounter(2, "FutureYinimroFast_EN", 1, "GearYinimro_EN");
-            futureYinimroHard.SimpleAddEncounter(2, "FutureYinimroSlow_EN", 1, "Faceless_EN", 1, "YesMan_EN");
-            futureYinimroHard.SimpleAddEncounter(1, "FutureYinimroSlow_EN", 1, "Faceless_EN", 2, "Streetlight_EN");
-            futureYinimroHard.SimpleAddEncounter(1, "FutureYinimroFast_EN", 1, "FutureYinimroSlow_EN", 2, "YesMan_EN");
-            futureYinimroHard.SimpleAddEncounter(1, "FutureYinimroFast_EN", 1, "FutureYinimroSlow_EN", 1, "Parfait_EN");
-            futureYinimroHard.SimpleAddEncounter(1, "FutureYinimroFast_EN", 1, "FutureYinimroSlow_EN", 1, "WanderFellow_EN");
+            futureYinimroHard.SimpleAddEncounter(2, RandomFuture(), 1, "WanderFellow_EN");
+            futureYinimroHard.SimpleAddEncounter(3, RandomFuture());
+            futureYinimroHard.SimpleAddEncounter(2, RandomFuture(), 2, "CriticalDarling_EN");
+            futureYinimroHard.SimpleAddEncounter(2, RandomFuture(), 1, "MechanicalAngel_EN");
+            futureYinimroHard.SimpleAddEncounter(2, RandomFuture(), 1, "Parfait_EN");
+            futureYinimroHard.SimpleAddEncounter(2, RandomFuture(), 1, "GearYinimro_EN");
+            futureYinimroHard.SimpleAddEncounter(2, RandomFuture(), 1, "Faceless_EN", 1, "Plugin_EN");
+            futureYinimroHard.SimpleAddEncounter(2, RandomFuture(), 2, "Streetlight_EN");
+            futureYinimroHard.SimpleAddEncounter(2, RandomFuture(), 2, "YesMan_EN");
 
 
 
