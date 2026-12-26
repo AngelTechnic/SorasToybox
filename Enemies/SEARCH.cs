@@ -14,17 +14,6 @@ namespace SorasToybox.Enemies
     {
         public static void Add()
         {
-            //Scars application
-            StatusEffect_Apply_Effect applyScars = ScriptableObject.CreateInstance<StatusEffect_Apply_Effect>();
-            applyScars._Status = StatusField.Scars;
-            
-            //Shield application
-            FieldEffect_Apply_Effect applyShield = ScriptableObject.CreateInstance<FieldEffect_Apply_Effect>();
-            applyShield._Field = StatusField.Shield;
-
-            //Max health please
-            ChangeMaxHealthEffect maxHealth = ScriptableObject.CreateInstance<ChangeMaxHealthEffect>();
-
             //Basic damage
             DamageEffect damage = ScriptableObject.CreateInstance<DamageEffect>();
             damage._indirect = false;
@@ -73,7 +62,7 @@ namespace SorasToybox.Enemies
                     Effects.GenerateEffect(splitMe, 1, Targeting.Slot_SelfSlot, Effects.CheckPreviousEffectCondition(true, 1)),
                     Effects.GenerateEffect(singleCelledOrganism, 1, Targeting.Slot_SelfSlot, Effects.CheckPreviousEffectCondition(true, 1)),
                 ],
-                Rarity = Rarity.Uncommon,
+                Rarity = Rarity.Rare,
                 Priority = Priority.Normal
             };
             searchSplit.AddIntentsToTarget(Targeting.Slot_SelfSlot, ["Damage_Prop", nameof(IntentType_GameIDs.Other_Spawn)]);
@@ -82,88 +71,32 @@ namespace SorasToybox.Enemies
             shardsliverVisuals._visuals = Visuals.Crush;
             shardsliverVisuals._animationTarget = Targeting.Slot_Front;
 
-            SwapToOneSideEffect swapLeft = ScriptableObject.CreateInstance<SwapToOneSideEffect>();
-            swapLeft._swapRight = false;
+            SwapToSidesEffect swapToSides = ScriptableObject.CreateInstance<SwapToSidesEffect>();
 
-            SwapToOneSideEffect swapRight = ScriptableObject.CreateInstance<SwapToOneSideEffect>();
-            swapRight._swapRight = true;
 
             //SHARD ability
             Ability searchShard = new Ability("SHARD", "ST_SEARCHShard_A")
             {
-                Description = "Moves Left. Deals a Painful amount of damage to the Opposing party member.",
+                Description = "Moves Left or right. Deals a Painful amount of damage to the Opposing party member.",
                 Cost = [Pigments.Red, Pigments.Red],
                 Effects =
                 [
-                    Effects.GenerateEffect(swapLeft, 1, Targeting.Slot_SelfSlot),
+                    Effects.GenerateEffect(swapToSides, 1, Targeting.Slot_SelfSlot),
                     Effects.GenerateEffect(shardsliverVisuals, 1, Targeting.Slot_Front),
                     Effects.GenerateEffect(damage, 3, Targeting.Slot_Front),
                 ],
                 Rarity = Rarity.Common,
                 Priority = Priority.Normal
             };
-            searchShard.AddIntentsToTarget(Targeting.Slot_SelfSlot, [nameof(IntentType_GameIDs.Swap_Left)]);
+            searchShard.AddIntentsToTarget(Targeting.Slot_SelfSlot, [nameof(IntentType_GameIDs.Swap_Sides)]);
             searchShard.AddIntentsToTarget(Targeting.Slot_OpponentLeft, [nameof(IntentType_GameIDs.Damage_3_6)]);
 
-            //SLIVER ability
-            Ability searchSliver = new Ability("SLIVER", "ST_SEARCHSliver_A")
-            {
-                Description = "Moves Right. Deals a Painful amount of damage to the Opposing party member.",
-                Cost = [Pigments.Red, Pigments.Red],
-                Effects =
-                [
-                    Effects.GenerateEffect(swapRight, 1, Targeting.Slot_SelfSlot),
-                    Effects.GenerateEffect(shardsliverVisuals, 1, Targeting.Slot_Front),
-                    Effects.GenerateEffect(damage, 3, Targeting.Slot_Front),
-                ],
-                Rarity = Rarity.Common,
-                Priority = Priority.Normal
-            };
-            searchSliver.AddIntentsToTarget(Targeting.Slot_SelfSlot, [nameof(IntentType_GameIDs.Swap_Right)]);
-            searchSliver.AddIntentsToTarget(Targeting.Slot_OpponentRight, [nameof(IntentType_GameIDs.Damage_3_6)]);
 
-            //SHELL ability
-            Ability searchShell = new Ability("SHELL", "ST_SEARCHShell_A")
-            {
-                Description = "Applies 3 Shield to the Left and Right positions.",
-                Cost = [Pigments.Red, Pigments.Blue],
-                Visuals = Visuals.Shield,
-                AnimationTarget = Targeting.Slot_AllySides,
-                Effects =
-                [
-                    Effects.GenerateEffect(applyShield, 3, Targeting.Slot_AllySides),
-                ],
-                Rarity = Rarity.Uncommon,
-                Priority = Priority.Normal
-            };
-            searchShell.AddIntentsToTarget(Targeting.Slot_AllySides, [nameof(IntentType_GameIDs.Field_Shield)]);
-
-            //setting up healing cuz i forgor :skull:
-            HealEffect heal = ScriptableObject.CreateInstance<HealEffect>();
-            heal._directHeal = true;
-
-            //SUBSTANCE ability
-            Ability searchSubstance = new Ability("SUBSTANCE", "ST_SEARCHSubstance_A")
-            {
-                Description = "Scars all enemies, and increases their max and current health.",
-                Cost = [Pigments.Blue, Pigments.Blue],
-                Visuals = Visuals.Genesis,
-                AnimationTarget = Targeting.Unit_AllAllies,
-                Effects =
-                [
-                    Effects.GenerateEffect(applyScars, 1, Targeting.Unit_AllAllies),
-                    Effects.GenerateEffect(maxHealth, 2, Targeting.Unit_AllAllies),
-                    Effects.GenerateEffect(heal, 2, Targeting.Unit_AllAllies),
-                ],
-                Rarity = Rarity.Rare,
-                Priority = Priority.Normal
-            };
-            searchSubstance.AddIntentsToTarget(Targeting.Unit_AllAllies, [nameof(IntentType_GameIDs.Status_Scars), nameof(IntentType_GameIDs.Heal_1_4)]);
 
             search.AddEnemyAbilities
             (
                 [
-                    searchSplit, searchShard, searchSliver, searchShell, searchSubstance,
+                    searchSplit, searchShard
                 ]
             );
 

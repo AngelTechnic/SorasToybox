@@ -15,6 +15,7 @@ namespace SorasToybox.Encounters
             //No more than three SEARCH per encounter. If you add more than that I will kill you.
             //Two are a contender for being the main enemy in a given encounter. Three MUST be.
             //One SEARCH is so pitiful by itself it could be medium-class filler in most fights.
+            //try to add CLOTHs as well
 
             Portals.AddPortalSign("SEARCH_Sign", ResourceLoader.LoadSprite("timelineSEARCH", new Vector2(0.5f, 0f), 32), Portals.EnemyIDColor);
 
@@ -42,7 +43,8 @@ namespace SorasToybox.Encounters
 
             searchMedium.SimpleAddEncounter(2, "SEARCH_EN", 1, "FlaMinGoa_EN");
             searchMedium.SimpleAddEncounter(2, "SEARCH_EN", 1, "Mudlung_EN");
-            searchMedium.SimpleAddEncounter(2, "SEARCH_EN", 1, "Spoggle_Spitfire_EN", 1, "Spoggle_Ruminating_EN");
+            searchMedium.SimpleAddEncounter(2, "SEARCH_EN", 1, "CLOTH_EN");
+            searchMedium.SimpleAddEncounter(1, "SEARCH_EN", 1, "CLOTH_EN", 1, "Spoggle_Spitfire_EN", 1, "Spoggle_Ruminating_EN");
 
             searchMedium.AddEncounterToDataBases();
             EnemyEncounterUtils.AddEncounterToZoneSelector("H_Zone01_SEARCH_Medium_EnemyBundle", 8, ZoneType_GameIDs.FarShore_Hard, BundleDifficulty.Medium);

@@ -133,6 +133,7 @@
     <None Remove="Assets\Enemies\noCorpse.png" />
     <None Remove="Assets\Enemies\tango_dead.png" />
     <None Remove="Assets\Enemies\TasbehtDead.png" />
+    <None Remove="Assets\Enemies\TimelineCLOTH.png" />
     <None Remove="Assets\Enemies\TimelineCooler.png" />
     <None Remove="Assets\Enemies\timelineDozer.png" />
     <None Remove="Assets\Enemies\timelineDozerWoke.png" />
@@ -471,6 +472,7 @@
     <EmbeddedResource Include="Assets\Enemies\DeadFutureYinimro.png" />
     <EmbeddedResource Include="Assets\Enemies\DeadSinful.png" />
     <EmbeddedResource Include="Assets\Enemies\DeadZizEgg.png" />
+    <EmbeddedResource Include="Assets\Enemies\TimelineCLOTH.png" />
     <EmbeddedResource Include="Assets\Enemies\TimelineCooler.png" />
     <EmbeddedResource Include="Assets\Enemies\TimelineFreezerRed.png" />
     <EmbeddedResource Include="Assets\Enemies\TimelineFutureYinimroFast.png" />

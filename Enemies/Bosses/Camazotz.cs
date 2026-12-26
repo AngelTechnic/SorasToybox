@@ -45,7 +45,7 @@ namespace SorasToybox.Enemies
                 DeathSound = "event:/SorasSFX/Enemies/Camazotz/CamazotzDie",
             };
             camazotz.AddPassives([Passives.GetCustomPassive("ST_Deathbound_PA"), Passives.Forgetful, Passives.Slippery]);
-            camazotz.PrepareEnemyPrefab("Assets/ToyboxEnemies/Camazotz/Camazotz_BOSS.prefab", SorasToybox.assetbundle, SorasToybox.assetbundle.LoadAsset<GameObject>("Assets/ToyboxEnemies/Freezer/FreezerGibs.prefab").GetComponent<ParticleSystem>());
+            camazotz.PrepareEnemyPrefab("Assets/ToyboxEnemies/Camazotz/Camazotz_BOSS.prefab", SorasToybox.assetbundle, SorasToybox.assetbundle.LoadAsset<GameObject>("Assets/ToyboxEnemies/Camazotz/CamazotzGibs.prefab").GetComponent<ParticleSystem>());
 
             /*Whitewash
             Change the Opposing party member to Grey. If that fails, deal a Painful amount of damage to them and turn them White.
@@ -102,7 +102,7 @@ namespace SorasToybox.Enemies
                     Effects.GenerateEffect(dogpileSuccessVis, 1, Targeting.Slot_SelfSlot, Effects.CheckMultiplePreviousEffectsCondition([true, true], [2, 1])),
                     Effects.GenerateEffect(antiOverclockDamage, 5, Targeting.Slot_OpponentSides, Effects.CheckMultiplePreviousEffectsCondition([true, true], [3, 2])),
                     Effects.GenerateEffect(dogpileFailVis, 1, Targeting.Slot_SelfSlot, Effects.CheckMultiplePreviousEffectsCondition([true, false], [4, 3])),
-                    Effects.GenerateEffect(giveOverclock, 1, Targeting.Slot_Front, Effects.CheckMultiplePreviousEffectsCondition([true, false], [5, 4])),
+                    Effects.GenerateEffect(giveOverclock, 2, Targeting.Slot_Front, Effects.CheckMultiplePreviousEffectsCondition([true, false], [5, 4])),
                     Effects.GenerateEffect(dogpileSubact, 1, Targeting.Slot_SelfSlot),
 
                 ]
@@ -125,9 +125,15 @@ namespace SorasToybox.Enemies
             getShield._Field = StatusField.Shield;
             getShield._UsePreviousExitValueAsMultiplier = true;
 
+            SpecificEnemiesTargeting targetCamazotz = ScriptableObject.CreateInstance<SpecificEnemiesTargeting>();
+            targetCamazotz.targetUnitAllySlots = true;
+            targetCamazotz.getAllUnitSelfSlots = true;
+            targetCamazotz._enemies = ["Camazotz_BOSS"];
+            targetCamazotz.slotOffsets = [0];
+
             Ability handicap = new("Handicap", "ST_Handicap_A")
             {
-                Description = "Removes all Overclock from the Opposing party member.\nIf successful, heals the Opposing party member.\nGains twice as much Shield.",
+                Description = "Removes all Overclock from the Opposing party member.\nIf successful, heals the Opposing party member.\nApplies twice as much Shield to Camazotz.",
                 Rarity = Rarity.Common,
                 Visuals = Visuals.UglyOnTheInside,
                 AnimationTarget = Targeting.Slot_Front,
@@ -135,11 +141,11 @@ namespace SorasToybox.Enemies
                 [
                     Effects.GenerateEffect(noOverclock, 1, Targeting.Slot_Front),
                     Effects.GenerateEffect(heal, 6, Targeting.Slot_Front, Effects.CheckPreviousEffectCondition(true, 1)),
-                    Effects.GenerateEffect(getShield, 2, Targeting.Slot_SelfAll, Effects.CheckPreviousEffectCondition(true, 2)),
+                    Effects.GenerateEffect(getShield, 2, targetCamazotz, Effects.CheckPreviousEffectCondition(true, 2)),
                 ]
             };
             handicap.AddIntentsToTarget(Targeting.Slot_Front, ["Rem_Status_Overclock", nameof(IntentType_GameIDs.Heal_5_10)]);
-            handicap.AddIntentsToTarget(Targeting.Slot_SelfAll, ["Field_Shield"]);
+            handicap.AddIntentsToTarget(targetCamazotz, ["Field_Shield"]);
 
             camazotz.AddEnemyAbilities([
                 whitewash, dogpile, handicap,

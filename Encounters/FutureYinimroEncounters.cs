@@ -37,7 +37,7 @@ namespace SorasToybox.Encounters
 
             EnemyEncounter_API futureYinimroHard = new EnemyEncounter_API(0, Abyss.H.YinimroF.Hard, futureYinimroSign)
             {
-                MusicEvent = "event:/SorasMusic/Enemies/YinimroMusic/Si riusopolisUptown",
+                MusicEvent = "event:/SorasMusic/Enemies/YinimroMusic/SiriusopolisUptown",
                 RoarEvent = "event:/SorasSFX/Enemies/FutureYinimro/FutureYRoar",
             };
 

@@ -137,11 +137,11 @@ namespace SorasToybox.CustomPassives
             }
 
             //Fragile passive woo yea woo
-            if (LoadedDBsHandler.PigmentDB.GetPigment("Broken") != null)
+            if (!LoadedDBsHandler.PassiveDB._PassivesPool.Contains("Fragile_PA"))
             {
                 // Fragile - broken pigment-related passive from Undivine Comedy (thanks WolfaCola)
                 PerformDoubleEffectPassiveAbility Fragile = ScriptableObject.CreateInstance<PerformDoubleEffectPassiveAbility>();
-                Fragile.name = "ST_Fragile_PA";
+                Fragile.name = "Fragile_PA";
                 Fragile._passiveName = "Fragile";
                 Fragile.m_PassiveID = "Fragile";
                 Fragile.passiveIcon = ResourceLoader.LoadSprite("Fragile");
@@ -560,7 +560,7 @@ namespace SorasToybox.CustomPassives
             }
 
             //broken blooded
-            if ((LoadedDBsHandler.PigmentDB.GetPigment("Broken") != null) && !LoadedDBsHandler.PassiveDB._PassivesPool.Contains("BrokenBlooded_1_PA"))
+            if (!LoadedDBsHandler.PassiveDB._PassivesPool.Contains("BrokenBlooded_1_PA"))
             {
                 GenerateColorManaEffect GiveBrokenPigment = ScriptableObject.CreateInstance<GenerateColorManaEffect>();
                 GiveBrokenPigment.mana = LoadedDBsHandler.PigmentDB.GetPigment("Broken");
@@ -585,7 +585,7 @@ namespace SorasToybox.CustomPassives
                 Debug.Log("Broken-Blooded already exists, skipping...");
             }
 
-            //broken blooded
+            //white blooded
             if ((LoadedDBsHandler.PigmentDB.GetPigment("White") != null) && !LoadedDBsHandler.PassiveDB._PassivesPool.Contains("WhiteBlooded_1_PA"))
             {
                 GenerateColorManaEffect GiveWhitePigment = ScriptableObject.CreateInstance<GenerateColorManaEffect>();
