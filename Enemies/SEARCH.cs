@@ -77,7 +77,7 @@ namespace SorasToybox.Enemies
             //SHARD ability
             Ability searchShard = new Ability("SHARD", "ST_SEARCHShard_A")
             {
-                Description = "Moves Left or right. Deals a Painful amount of damage to the Opposing party member.",
+                Description = "Moves Left or Right. Deals a Painful amount of damage to the Opposing party member.",
                 Cost = [Pigments.Red, Pigments.Red],
                 Effects =
                 [

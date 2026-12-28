@@ -34,7 +34,6 @@ namespace SorasToybox.Encounters
 
             zizHard.SimpleAddEncounter(1, "ZizletEgg_EN", 2, Enemies.Darling);
             zizHard.SimpleAddEncounter(1, "ZizletEgg_EN", 2, Enemies.Yinimro.Gear);
-            zizHard.SimpleAddEncounter(1, "ZizletEgg_EN", 1, "TheHandOfGod_EN");
             zizHard.SimpleAddEncounter(1, Enemies.Ziz, 1, Enemies.Shambler, 1, Jumble.Mythos);
             zizHard.SimpleAddEncounter(1, Enemies.Ziz, 3, "Plugin_EN");
             zizHard.SimpleAddEncounter(1, Enemies.Ziz, 2, Enemies.Wander);
